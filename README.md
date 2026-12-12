@@ -6,7 +6,9 @@
 
 <!-- Center GIF -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="450" alt="Coding GIF"/>
+  <img src="./github-coding-animation.gif"
+       alt="My Coding Animation"
+       width="300"/>
 </p>
 
 <p align="left">
